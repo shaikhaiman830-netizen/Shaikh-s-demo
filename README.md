@@ -1,3 +1,3 @@
 # Shaikh's-demo
-this is my first Git Repository.
+This is my first Git Repository.
 Author- Aiman Shaikh
